@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StudentInfo - Student Information System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="auth" class="auth">
+  <form id="authForm" class="card auth-card">
+    <h1>🎓 StudentInfo</h1>
+    <p id="authMsg" class="muted">Login to continue</p>
+    <input id="aUser" placeholder="Username" required>
+    <input id="aPass" type="password" placeholder="Password" required>
+    <button class="btn" type="submit" id="authBtn">Login</button>
+    <a href="#" id="authToggle">New user? Register</a>
+    <small class="muted">Demo: admin / admin123</small>
+  </form>
+</div>
+
+<div id="app" class="hidden">
+  <aside class="sidebar" id="sidebar">
+    <h2>🎓 StudentInfo</h2>
+    <nav>
+      <a data-page="dashboard">📊 Dashboard</a>
+      <a data-page="listing">👥 Students</a>
+      <a data-page="register">➕ Registration</a>
+      <a data-page="profile">🧑 Profile</a>
+      <a data-page="academic">📚 Academic Records</a>
+      <a data-page="attendance">🗓️ Attendance</a>
+      <a data-page="fees">💰 Fees</a>
+      <a data-page="reports">📄 Reports</a>
+    </nav>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <button id="menuBtn" class="btn small">☰</button>
+      <span id="welcome"></span>
+      <span><button id="darkBtn" class="btn small">🌙</button> <button id="logout" class="btn small">Logout</button></span>
+    </header>
+    <main id="view"></main>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
